@@ -1,0 +1,68 @@
+[
+  {
+    "id": "m_gl_5_egypt",
+    "title": "Ägypten am Nil",
+    "gradeBand": "5_6",
+    "lessons": [
+      {
+        "id": "l1",
+        "title": "Warum siedeln Menschen am Nil?",
+        "type": "reading"
+      },
+      {
+        "id": "l2",
+        "title": "Quellenlabor: Tontafel analysieren",
+        "type": "task"
+      },
+      {
+        "id": "l3",
+        "title": "Quiz: Nilschwemme & Versorgung",
+        "type": "quiz"
+      }
+    ]
+  },
+  {
+    "id": "m_gl_5_greece",
+    "title": "Griechische Polis & Demokratie",
+    "gradeBand": "5_6",
+    "lessons": [
+      {
+        "id": "l1",
+        "title": "Was ist eine Polis?",
+        "type": "reading"
+      },
+      {
+        "id": "l2",
+        "title": "Demokratie in Athen",
+        "type": "task"
+      },
+      {
+        "id": "l3",
+        "title": "Quiz: Polis-Grundlagen",
+        "type": "quiz"
+      }
+    ]
+  },
+  {
+    "id": "m_gl_9_coldwar",
+    "title": "Kalter Krieg & geteiltes Deutschland",
+    "gradeBand": "9_10",
+    "lessons": [
+      {
+        "id": "l1",
+        "title": "Blockbildung & Berlin",
+        "type": "reading"
+      },
+      {
+        "id": "l2",
+        "title": "Szenario: Checkpoint 1961",
+        "type": "task"
+      },
+      {
+        "id": "l3",
+        "title": "Quiz: Luftbrücke & Mauer",
+        "type": "quiz"
+      }
+    ]
+  }
+]
